@@ -1,0 +1,17 @@
+.app-header {
+    background-color: rgb(165, 165, 165);
+    color: aqua;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0, 0.15);
+}
+
+.app-header h1{
+    margin: 0;
+    font-size: 28px;
+}
+
+.app-header p{
+    margin-top: 8px;
+    font-size: 16px;
+    opacity: 0.9;
+}
